@@ -1,0 +1,13 @@
+# Файл .replit
+language = "php"
+run = "php -S 0.0.0.0:8080 index.php"
+
+[interpreter]
+[interpreter.command]
+  args = [
+    "pkgs",
+    "install",
+    "-y",
+    "php",
+    "php-curl",
+  ]
